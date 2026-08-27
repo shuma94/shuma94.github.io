@@ -1,0 +1,7 @@
+.teaching-photo { margin: 0 0 40px; }
+.teaching-photo img { display: block; width: 100%; height: auto; }
+.teaching-section { margin-top: 42px; }
+.course-entry, .capstone { padding: 16px 0; border-top: 1px solid var(--border); }
+.course-entry h3, .capstone h3 { font-family: inherit; font-size: 16.5px; font-weight: 600; margin-bottom: 6px; }
+.course-code, .status { color: var(--muted); font-size: 14px; }
+.status { font-style: italic; }

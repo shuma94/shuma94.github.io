@@ -1,0 +1,5 @@
+.grants { list-style: none; padding: 0; margin: 0; }
+.grants li { display: grid; grid-template-columns: 105px 1fr; gap: 18px; margin-bottom: 17px; }
+.grant-years { color: var(--muted); white-space: nowrap; }
+.grants strong { font-weight: 600; }
+@media (max-width: 600px) { .grants li { grid-template-columns: 1fr; gap: 1px; } }
