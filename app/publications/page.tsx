@@ -15,8 +15,20 @@ export default function Publications() {
             <div>
               <h3>{p.title}</h3>
               <p><AuthorList names={p.authors}/></p>
-              <p className="journal">{p.arxiv ? <><em>Preprint</em> · {p.status}</> : <><em>{p.journal}</em>, {p.details}</>}</p>
-              <p className="pub-links">{p.arxiv ? <a href={p.arxiv} target="_blank" rel="noreferrer">arXiv:2601.11041</a> : <><a href={`https://doi.org/${p.doi}`} target="_blank" rel="noreferrer">Journal</a> · <a href={p.pdf} className="pdf-link" target="_blank" rel="noreferrer" aria-label={`Open PDF: ${p.title}`}><span className="pdf-icon" aria-hidden="true">PDF</span></a></>}</p>
+              <p className="journal">
+                <em>{p.journal}</em>
+                {p.arxiv ? p.status && <> · {p.status}</> : <>, {p.details}</>}
+              </p>
+              <p className="pub-links">
+                {p.arxiv && <a href={p.arxiv} target="_blank" rel="noreferrer">{p.details}</a>}
+                {p.doi && <a href={`https://doi.org/${p.doi}`} target="_blank" rel="noreferrer">Journal</a>}
+                {p.pdf && <>
+                  {(p.arxiv || p.doi) && ' · '}
+                  <a href={p.pdf} className="pdf-link" target="_blank" rel="noreferrer" aria-label={`Open PDF: ${p.title}`}>
+                    <span className="pdf-icon" aria-hidden="true">PDF</span>
+                  </a>
+                </>}
+              </p>
             </div>
           </article>)}
         </div>
