@@ -24,7 +24,7 @@ export default function Home() {
     <section>
       <h2>News</h2>
       <ul className="news-list">
-        <li><strong>Awarded @ Aug 2026:</strong> National Natural Science Foundation of China (NSFC) Young Scientists Fund (Category C) <span className="chinese-project">（国家自然科学基金青年科学基金项目（C类））</span></li>
+        <li><strong>Awarded @ Aug 2026:</strong> <a href="https://www.math.hkbu.edu.hk/news-events/news/fnql48igfpv2grk19kp7uwlg" target="_blank" rel="noreferrer">National Natural Science Foundation of China (NSFC) Young Scientists Fund (Category C)</a> <span className="chinese-project">（国家自然科学基金青年科学基金项目（C类））</span></li>
         <li><strong>Organizer @ Jun 29–Jul 3, 2026:</strong> <a href="https://scicade.org/minisymposia" target="_blank" rel="noreferrer">SciCADE 2026 — Mini-Symposium MS26: Recent advances in numerical approaches for geometric partial differential equations and interfacial dynamics</a></li>
         <li><strong>Organizer @ January 5–9, 2026:</strong> <a href="https://www.math.hkbu.edu.hk/events/schaback80" target="_blank" rel="noreferrer">Conference on Modern Kernel Methods and Applications</a><br/><span className="news-detail">On the Occasion of Robert Schaback’s 80th Birthday · Hong Kong Baptist University</span></li>
         <li><strong>Awarded @ 2025:</strong> <a href="https://www.math.hkbu.edu.hk/news-events/news/v75wfbc22evkfpceir3py7b9" target="_blank" rel="noreferrer">Guangdong Basic and Applied Basic Research Foundation project</a> <span className="chinese-project">（广东省面上项目）</span></li>
